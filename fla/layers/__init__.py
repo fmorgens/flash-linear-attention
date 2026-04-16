@@ -17,6 +17,7 @@ from .gated_deltanet import GatedDeltaNet
 from .gated_deltaproduct import GatedDeltaProduct
 from .gla import GatedLinearAttention
 from .gsa import GatedSlotAttention
+from .harm import HARMAttention
 from .hgrn import HGRNAttention
 from .hgrn2 import HGRN2Attention
 from .kda import KimiDeltaAttention
@@ -49,6 +50,7 @@ __all__ = [
     'GatedDeltaProduct',
     'GatedLinearAttention',
     'GatedSlotAttention',
+    'HARMAttention',
     'HGRN2Attention',
     'HGRNAttention',
     'KimiDeltaAttention',
